@@ -278,7 +278,7 @@ def page(a, articles, style):
       <a href="https://www.linkedin.com/in/blakeruwali" rel="me">LinkedIn</a>
       <a href="https://www.facebook.com/bikigram" rel="me">Facebook</a>
       <a href="https://www.instagram.com/blakeruwali/" rel="me">Instagram</a>
-      <a href="https://www.tiktok.com/@blakeruwali" rel="me">TikTok</a>
+      <a href="https://www.tiktok.com/@blake.ruwali" rel="me">TikTok</a>
       <a href="https://www.youtube.com/@blakeruwali" rel="me">YouTube</a>
       <a href="https://www.techeo.com/">Techeo</a>
       <a href="https://hometsair.com/">Home+ Air &amp; Heat</a>
@@ -319,7 +319,7 @@ def llms_txt(articles):
         "- [YouTube](https://www.youtube.com/@blakeruwali)",
         "- [Instagram](https://www.instagram.com/blakeruwali/)",
         "- [Facebook](https://www.facebook.com/bikigram)",
-        "- [TikTok](https://www.tiktok.com/@blakeruwali)",
+        "- [TikTok](https://www.tiktok.com/@blake.ruwali)",
         "",
     ]
     return "\n".join(lines)
